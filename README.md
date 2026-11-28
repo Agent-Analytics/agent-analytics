@@ -22,6 +22,8 @@ Self-host this repo on Cloudflare Workers + D1 or Docker/Kubernetes + SQLite. If
 
 [Docs](https://docs.agentanalytics.sh) - [API](https://docs.agentanalytics.sh/api/)
 
+Agent skills and the hosted MCP connection for [agentanalytics.sh](https://agentanalytics.sh): [Agent-Analytics/skills](https://github.com/Agent-Analytics/skills). One command: `claude mcp add agent-analytics --transport http https://mcp.agentanalytics.sh/mcp`.
+
 ## Why Agent Analytics
 
 - Agent-readable by design. Your agent can call CLI commands or HTTP endpoints directly and reason over structured analytics data.
